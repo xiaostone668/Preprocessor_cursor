@@ -1,0 +1,46 @@
+# Build outputs
+/build/
+/build_*/
+/out/
+/bin/
+/lib/
+/dist/
+
+# Visual Studio / MSVC
+/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.aps
+*.opendb
+*.pdb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.pch
+*.obj
+*.idb
+*.exe
+*.dll
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# vcpkg artifacts (keep manifest)
+vcpkg_installed/
+vcpkg/buildtrees/
+vcpkg/downloads/
+vcpkg/packages/
+
+# Logs / temp
+*.log
+*.tmp
+
